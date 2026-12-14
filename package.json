@@ -1,0 +1,31 @@
+{
+  "name": "shamsi-repeat-preview",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-strip-types --test calendar.test.mjs",
+    "build": "tsc && vite build && node single.mjs",
+    "browser": "playwright test",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "jalaali-js": "^2.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/jalaali-js": "^1.2.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "ical.js": "^2.2.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  }
+}
